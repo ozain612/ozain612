@@ -2,7 +2,7 @@
 
 # Hi, I'm Omar Zain Hassan 👋
 
-I build software that solves real problems, from the idea to real people using it. I finished school in 2026 and I'm applying to study **Computer Science in the US**.
+I build software that solves real problems, from the idea to real people using it.
 
 Every project here is a solo project, built with AI tools as part of my workflow.
 
